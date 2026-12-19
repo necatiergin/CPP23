@@ -29,3 +29,12 @@ int main()
 
     auto t3 = Text{"Modern"}.appended(" C++");
 }
+
+
+/*
+    
+t.appended(...)	                Copy construction
+std::move(t).appended(...)	    Move construction
+Text{...}.appended(...)	        direct initialization with PRvalue
+*/
+    
